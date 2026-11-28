@@ -1,0 +1,373 @@
+{
+  "calls": [
+    {
+      "call": "r7",
+      "endpoints": [
+        "studio",
+        "rover"
+      ],
+      "directions": [
+        "studio>rover",
+        "rover>studio"
+      ],
+      "relays": [
+        "east",
+        "west"
+      ]
+    },
+    {
+      "call": "r9",
+      "endpoints": [
+        "host",
+        "booth"
+      ],
+      "directions": [
+        "host>booth"
+      ],
+      "relays": [
+        "west"
+      ]
+    }
+  ],
+  "relays": [
+    {
+      "relay": "east",
+      "slots": 2,
+      "capBytes": 2048
+    },
+    {
+      "relay": "west",
+      "slots": 2,
+      "capBytes": 2048
+    }
+  ],
+  "candidates": [
+    {
+      "at": 1,
+      "call": "r7",
+      "generation": 1,
+      "endpoint": "studio",
+      "candidate": "sH",
+      "kind": "host",
+      "address": "10.10.0.19",
+      "allocation": null
+    },
+    {
+      "at": 1,
+      "call": "r7",
+      "generation": 1,
+      "endpoint": "rover",
+      "candidate": "rR",
+      "kind": "srflx",
+      "address": "192.0.2.18",
+      "allocation": null
+    },
+    {
+      "at": 1,
+      "call": "r7",
+      "generation": 1,
+      "endpoint": "studio",
+      "candidate": "s1",
+      "kind": "relay",
+      "address": "192.0.2.21",
+      "allocation": "e1"
+    },
+    {
+      "at": 1,
+      "call": "r7",
+      "generation": 1,
+      "endpoint": "rover",
+      "candidate": "r1",
+      "kind": "relay",
+      "address": "192.0.2.22",
+      "allocation": "e2"
+    },
+    {
+      "at": 8,
+      "call": "r7",
+      "generation": 2,
+      "endpoint": "studio",
+      "candidate": "s2",
+      "kind": "relay",
+      "address": "198.51.100.21",
+      "allocation": "w1"
+    },
+    {
+      "at": 8,
+      "call": "r7",
+      "generation": 2,
+      "endpoint": "rover",
+      "candidate": "r2",
+      "kind": "relay",
+      "address": "198.51.100.22",
+      "allocation": "w2"
+    },
+    {
+      "at": 10,
+      "call": "r9",
+      "generation": 1,
+      "endpoint": "host",
+      "candidate": "h1",
+      "kind": "relay",
+      "address": "198.51.100.23",
+      "allocation": "w3"
+    },
+    {
+      "at": 10,
+      "call": "r9",
+      "generation": 1,
+      "endpoint": "booth",
+      "candidate": "b1",
+      "kind": "relay",
+      "address": "198.51.100.24",
+      "allocation": "w4"
+    }
+  ],
+  "allocations": [
+    {
+      "at": 1,
+      "relay": "east",
+      "allocation": "e1",
+      "call": "r7",
+      "generation": 1,
+      "endpoint": "studio",
+      "state": "active",
+      "until": 22
+    },
+    {
+      "at": 1,
+      "relay": "east",
+      "allocation": "e2",
+      "call": "r7",
+      "generation": 1,
+      "endpoint": "rover",
+      "state": "active",
+      "until": 22
+    },
+    {
+      "at": 8,
+      "relay": "west",
+      "allocation": "w1",
+      "call": "r7",
+      "generation": 2,
+      "endpoint": "studio",
+      "state": "active",
+      "until": 38
+    },
+    {
+      "at": 8,
+      "relay": "west",
+      "allocation": "w2",
+      "call": "r7",
+      "generation": 2,
+      "endpoint": "rover",
+      "state": "active",
+      "until": 38
+    },
+    {
+      "at": 10,
+      "relay": "west",
+      "allocation": "w3",
+      "call": "r9",
+      "generation": 1,
+      "endpoint": "host",
+      "state": "requested",
+      "until": null
+    },
+    {
+      "at": 10,
+      "relay": "west",
+      "allocation": "w4",
+      "call": "r9",
+      "generation": 1,
+      "endpoint": "booth",
+      "state": "requested",
+      "until": null
+    },
+    {
+      "at": 12,
+      "relay": "east",
+      "allocation": "e2",
+      "call": "r7",
+      "generation": 1,
+      "endpoint": "rover",
+      "state": "release-pending",
+      "until": null
+    },
+    {
+      "at": 17,
+      "relay": "east",
+      "allocation": "e2",
+      "call": "r7",
+      "generation": 1,
+      "endpoint": "rover",
+      "state": "released",
+      "until": null
+    },
+    {
+      "at": 18,
+      "relay": "east",
+      "allocation": "e1",
+      "call": "r7",
+      "generation": 1,
+      "endpoint": "studio",
+      "state": "released",
+      "until": null
+    }
+  ],
+  "checks": [
+    {
+      "at": 2,
+      "call": "r7",
+      "generation": 1,
+      "reporter": "studio",
+      "local": "s1",
+      "remote": "r1",
+      "state": "ok"
+    },
+    {
+      "at": 3,
+      "call": "r7",
+      "generation": 1,
+      "reporter": "rover",
+      "local": "r1",
+      "remote": "s1",
+      "state": "ok"
+    },
+    {
+      "at": 9,
+      "call": "r7",
+      "generation": 2,
+      "reporter": "studio",
+      "local": "s2",
+      "remote": "r2",
+      "state": "ok"
+    },
+    {
+      "at": 12,
+      "call": "r7",
+      "generation": 2,
+      "reporter": "rover",
+      "local": "r2",
+      "remote": "s2",
+      "state": "ok"
+    },
+    {
+      "at": 19,
+      "call": "r7",
+      "generation": 1,
+      "reporter": "rover",
+      "local": "r1",
+      "remote": "s1",
+      "state": "ok"
+    }
+  ],
+  "nominations": [
+    {
+      "at": 3,
+      "call": "r7",
+      "generation": 1,
+      "reporter": "studio",
+      "local": "s1",
+      "remote": "r1"
+    },
+    {
+      "at": 4,
+      "call": "r7",
+      "generation": 1,
+      "reporter": "rover",
+      "local": "r1",
+      "remote": "s1"
+    },
+    {
+      "at": 9,
+      "call": "r7",
+      "generation": 2,
+      "reporter": "studio",
+      "local": "s2",
+      "remote": "r2"
+    },
+    {
+      "at": 12,
+      "call": "r7",
+      "generation": 2,
+      "reporter": "rover",
+      "local": "r2",
+      "remote": "s2"
+    }
+  ],
+  "frames": [
+    {
+      "at": 5,
+      "call": "r7",
+      "generation": 1,
+      "flow": "program",
+      "direction": "studio>rover",
+      "seq": 400,
+      "payload": "RjE="
+    },
+    {
+      "at": 11,
+      "call": "r7",
+      "generation": 1,
+      "flow": "program",
+      "direction": "studio>rover",
+      "seq": 401,
+      "payload": "RjI="
+    },
+    {
+      "at": 12,
+      "call": "r7",
+      "generation": 2,
+      "flow": "program",
+      "direction": "studio>rover",
+      "seq": 401,
+      "payload": "RjI="
+    },
+    {
+      "at": 13,
+      "call": "r7",
+      "generation": 2,
+      "flow": "program",
+      "direction": "studio>rover",
+      "seq": 402,
+      "payload": "RjM="
+    },
+    {
+      "at": 13,
+      "call": "r7",
+      "generation": 2,
+      "flow": "cue",
+      "direction": "rover>studio",
+      "seq": 1,
+      "payload": "QzE="
+    },
+    {
+      "at": 15,
+      "call": "r7",
+      "generation": 2,
+      "flow": "cue",
+      "direction": "rover>studio",
+      "seq": 2,
+      "payload": "QzI="
+    },
+    {
+      "at": 16,
+      "call": "r7",
+      "generation": 2,
+      "flow": "program",
+      "direction": "studio>rover",
+      "seq": 403,
+      "payload": "RjQ="
+    }
+  ],
+  "permissions": [
+    {
+      "at": 14,
+      "call": "r7",
+      "kind": "direction",
+      "subject": "rover>studio",
+      "allow": false
+    }
+  ]
+}
